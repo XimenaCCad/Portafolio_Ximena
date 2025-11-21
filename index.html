@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio — Ximena Cedillo</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER (siempre visible) -->
+  <header class="site-header" role="banner">
+    <div class="container header-row">
+      <div class="brand">
+        <a href="#" class="logo" data-section="inicio" aria-label="Ir a inicio">Ximena Cedillo</a>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Principal">
+        <ul id="navList" class="nav-list">
+          <li><button class="nav-btn active" data-section="inicio">Inicio</button></li>
+          <li><button class="nav-btn" data-section="sobre-mi">Sobre mí</button></li>
+          <li><button class="nav-btn" data-section="proyectos">Proyectos</button></li>
+          <li><button class="nav-btn" data-section="contacto">Contacto</button></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="icon-btn" title="Cambiar tema" aria-pressed="false">🌗</button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- APP (SPA) -->
+  <main id="app" role="main">
+
+    <!-- INICIO -->
+    <section id="inicio" class="page section visible" aria-labelledby="inicio-title">
+      <div class="container home-grid">
+        <div class="photo-wrap">
+          <img src="img/foto.jpg" alt="Foto profesional Ximena" class="hero-photo">
+        </div>
+
+        <div class="hero-text">
+          <h1 id="inicio-title" class="hero-title">XIMENA<br>CEDILLO</h1>
+          <p class="hero-sub">Apasionada por la mercadotecnia</p>
+          <p class="hero-desc">
+            Bienvenido/a a mi portafolio profesional, aquí encontrarás diferentes secciones donde hablaré de mi formación,
+            habilidades y mis proyectos. Gracias por tomarte el tiempo de conocer mi trayectoria.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn" data-section="sobre-mi">SOBRE MÍ</button>
+            <button class="btn outline" data-section="proyectos">PROYECTOS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="page section" aria-labelledby="sobre-title">
+      <div class="container about-grid">
+        <div class="about-left">
+          <h2 id="sobre-title" class="section-title">SOBRE MÍ</h2>
+          <img src="img/foto.jpg" alt="Foto profesional Ximena" class="about-photo">
+        </div>
+
+        <div class="about-body">
+          <p>¡Hola! Soy estudiante de Marketing en la Universidad La Salle.</p>
+
+          <p>He tomado varios cursos en línea a través de Santander Open Academy, donde aprendí sobre Marketing Automation, 
+          Comunicación Efectiva, entre otros conocimientos que me han ayudado a desarrollar una base sólida para mi formación profesional.</p>
+
+          <p>Tengo gran interés en el diseño de promociones y campañas publicitarias. Ya he trabajado en pequeños proyectos personales, 
+          los cuales pueden ver aquí. Mis objetivos son crecer profesionalmente para crear mi propia agencia de publicidad, tener una estabilidad 
+          económica y ser independiente.</p>
+
+          <p>Me motiva el deseo de crear una mejor vida para mí y mi familia, haciendo lo que me apasiona. En lo personal, me considero una persona 
+          resiliente, responsable y honesta. Me gusta leer, ir al gimnasio y pasar tiempo con mis seres queridos. Creo que el equilibrio entre lo 
+          profesional y lo personal es clave para crecer de forma auténtica y sostenible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="page section" aria-labelledby="proy-title">
+      <div class="container">
+        <h2 id="proy-title" class="section-title">PROYECTOS</h2>
+
+        <div class="projects-grid" id="projectsGrid" role="list">
+          <article class="project-card" role="listitem">
+            <img src="img/papas.jpg" alt="Promoción de papas preparadas" loading="lazy"
+                 data-title="Promoción de un local de papas"
+                 data-desc="Diseño promocional para un local de papas preparadas.">
+            <p class="project-caption">Promoción de un local de papas</p>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <img src="img/cleaning.jpg" alt="Propaganda para limpieza" loading="lazy"
+                 data-title="Propaganda para negocio de limpieza"
+                 data-desc="Flyer publicitario en inglés para servicio de limpieza.">
+            <p class="project-caption">Propaganda para negocio de limpieza</p>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <img src="img/moana.jpg" alt="Invitación Moana" loading="lazy"
+                 data-title="Invitación para fiesta infantil de Moana"
+                 data-desc="Invitación temática de estilo Moana para celebración infantil.">
+            <p class="project-caption">Invitación para una fiesta infantil de Moana</p>
+          </article>
+        </div>
+      </div>
+    </section>
+<!-- SECCIÓN: CONTACTO -->
+<section id="contacto" class="page section">
+  <div class="container contact-wrapper">
+
+    <h2 class="section-title">CONTACTO</h2>
+
+    <div class="contact-layout">
+
+      <!-- FORMULARIO -->
+      <div class="contact-card">
+        <h3 class="contact-card-title">Envíame un mensaje</h3>
+
+        <form id="contactForm" class="contact-form" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input id="name" type="text" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo</label>
+              <input id="email" type="email" placeholder="tucorreo@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Asunto</label>
+            <input id="subject" type="text" placeholder="Motivo del mensaje">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          </div>
+
+          <div class="form-btns">
+            <button type="submit" class="btn">Enviar</button>
+            <button type="reset" class="btn outline">Limpiar</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- INFO DE CONTACTO -->
+      <aside class="contact-info">
+
+  <p class="contact-line">
+    <img src="img/icon-location.jpg" class="icon-inline">
+    Ciudad de México, México
+  </p>
+
+  <p class="contact-line">
+    <img src="img/icon-phone.jpg" class="icon-inline">
+    <a href="tel:5544773630" class="contact-link">5544773630</a>
+  </p>
+
+  <p class="contact-line">
+    <img src="img/icon-instagram.jpg" class="icon-inline">
+    <a href="https://www.instagram.com/ximee.cedillo" target="_blank" class="contact-link">
+      ximee.cedillo
+    </a>
+  </p>
+
+  <p class="contact-line">
+    <img src="img/icon-linkedin.jpg" class="icon-inline">
+    <a href="http://www.linkedin.com/in/ximena-cedillo-083012385" target="_blank" class="contact-link">
+      ximena-cedillo
+    </a>
+  </p>
+
+  <p class="contact-line">
+    <img src="img/icon-email.jpg" class="icon-inline">
+    <a href="mailto:ximenacedillo@lasallistas.org.mx" class="contact-link">
+      ximenacedillo@lasallistas.org.mx
+    </a>
+  </p>
+
+</aside>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- MODAL -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modalClose" class="modal-close" aria-label="Cerrar">×</button>
+      <img id="modalImage" src="" alt="">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ximena Mayte Cedillo Cadena</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
